@@ -1,0 +1,553 @@
+/* =================================
+   EVENT DETAILS PAGES
+   Black and Cherry Red Theme
+================================= */
+
+.event-page {
+    background: #0c0c0e;
+    color: white;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+/* Common headings */
+
+.event-page h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.event-page h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.event-page h3 {
+    margin-bottom: 10px;
+}
+
+.event-page h1 span,
+.event-page h2 span,
+.installation-hero span {
+    color: #ed1745;
+}
+
+.event-page p {
+    color: #bdbdc3;
+    line-height: 1.6;
+}
+
+.small-heading {
+    color: #ed1745 !important;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.event-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    margin-bottom: 60px;
+}
+
+.event-intro {
+    flex: 1;
+}
+
+.event-poster {
+    flex: 1;
+    text-align: center;
+}
+
+.event-poster img {
+    width: 80%;
+    max-height: 420px;
+    object-fit: contain;
+    border: 2px solid #ed1745;
+    border-radius: 12px;
+}
+
+.event-poster img:hover {
+    border-color: white;
+}
+
+.installation-hero {
+    padding: 45px 30px;
+    background: #151517;
+    border-left: 5px solid #ed1745;
+    margin-bottom: 60px;
+}
+
+.installation-hero h1 {
+    font-size: 42px;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.event-button {
+    display: inline-block;
+    background: #ed1745;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: 1px solid #ed1745;
+    border-radius: 25px;
+    margin: 15px 8px 0 0;
+    font-size: 13px;
+}
+
+.event-button:hover {
+    background: transparent;
+    color: #ed1745;
+}
+
+.event-button.outline {
+    background: transparent;
+    border-color: #555;
+}
+
+.event-button.outline:hover {
+    border-color: #ed1745;
+    color: #ed1745;
+}
+
+
+/* =================================
+   EVENT INFORMATION
+================================= */
+
+.event-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 65px;
+}
+
+.stat-box {
+    background: #171719;
+    border: 1px solid #29292c;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+.stat-box h2 {
+    color: #ed1745;
+    font-size: 30px;
+    margin: 0;
+}
+
+.stat-box p {
+    margin: 8px 0;
+}
+
+.stat-box small {
+    color: #bdbdc3;
+}
+
+.stat-box.highlight {
+    background: #c90035;
+}
+
+.stat-box.highlight h2,
+.stat-box.highlight p,
+.stat-box.highlight small {
+    color: white;
+}
+
+
+/* =================================
+   COMMON SECTIONS
+================================= */
+
+.event-section {
+    margin-bottom: 65px;
+}
+
+.event-section > p {
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   CHALLENGE
+================================= */
+
+.challenge-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.challenge-list div {
+    background: #19191c;
+    border: 1px solid #303034;
+    padding: 13px 18px;
+    border-radius: 25px;
+}
+
+.challenge-list div:hover {
+    border-color: #ed1745;
+    color: #ed1745;
+}
+
+
+/* =================================
+   THEMES
+================================= */
+
+.theme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.theme-box {
+    background: #171719;
+    border: 1px solid #29292c;
+    padding: 18px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.theme-box:hover {
+    border-color: #ed1745;
+    background: #211116;
+}
+
+
+/* =================================
+   TIMELINE
+================================= */
+
+.timeline {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.date-card {
+    background: #c90035;
+    padding: 25px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.date-card h2 {
+    font-size: 55px;
+    margin: 0;
+}
+
+.date-card h3 {
+    font-size: 13px;
+}
+
+.date-card p {
+    color: white;
+    font-size: 13px;
+}
+
+.schedule-list {
+    border-left: 2px solid #ed1745;
+    padding-left: 20px;
+}
+
+.schedule-box {
+    background: #171719;
+    border: 1px solid #29292c;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.schedule-box small {
+    color: #ed1745;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.schedule-box h3 {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.schedule-box p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.schedule-box:hover {
+    border-color: #ed1745;
+}
+
+
+/* =================================
+   JURY AND OUTCOMES
+================================= */
+
+.jury-grid,
+.outcome-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.jury-card,
+.outcome-card {
+    background: #171719;
+    border: 1px solid #29292c;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+.jury-card small,
+.outcome-card small {
+    display: inline-block;
+    background: #39121e;
+    color: #ff6687;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 10px;
+    margin-bottom: 12px;
+}
+
+.jury-card p,
+.outcome-card p {
+    font-size: 13px;
+}
+
+.jury-card:hover,
+.outcome-card:hover {
+    border-color: #ed1745;
+}
+
+.outcome-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+
+/* =================================
+   PHOTO GALLERY
+================================= */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.photo-card {
+    position: relative;
+    background: #171719;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #29292c;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card p {
+    padding: 12px;
+    margin: 0;
+    color: white;
+    font-size: 13px;
+}
+
+.photo-card:hover {
+    border-color: #ed1745;
+}
+
+.photo-card img:hover {
+    opacity: 0.85;
+}
+
+.installation-photos {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.installation-photos img {
+    height: 300px;
+}
+
+
+/* =================================
+   FINAL SECTION
+================================= */
+
+.event-cta {
+    background: #171719;
+    border: 1px solid #51202d;
+    border-radius: 15px;
+    padding: 35px;
+    margin: 60px 0 20px;
+}
+
+.event-cta h2 {
+    margin-bottom: 10px;
+}
+
+.installation-cta {
+    text-align: center;
+    padding: 50px 25px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 800px) {
+
+    .event-page {
+        padding: 20px;
+    }
+
+    .event-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .event-poster img {
+        width: 100%;
+    }
+
+    .event-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .theme-grid,
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+
+    .jury-grid,
+    .outcome-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .event-page h1,
+    .installation-hero h1 {
+        font-size: 30px;
+    }
+
+    .event-stats,
+    .theme-grid,
+    .photo-grid,
+    .installation-photos {
+        grid-template-columns: 1fr;
+    }
+
+    .event-cta {
+        padding: 22px;
+    }
+
+}
+
+/* =================================
+   EVENT REGISTRATION FORM
+================================= */
+
+.event-registration {
+    background: #151517;
+    border: 1px solid #49202b;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 50px 0;
+}
+
+.event-registration h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.event-registration h2 span {
+    color: #ff3155;
+}
+
+.event-registration > p {
+    color: #bdbdbd;
+    margin-bottom: 25px;
+}
+
+#eventRegistrationForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: white;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    background: #202023;
+    color: white;
+    border: 1px solid #38383d;
+    border-radius: 7px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ff3155;
+}
+
+.form-group select option {
+    background: #202023;
+    color: white;
+}
+
+.form-submit {
+    grid-column: 1 / -1;
+    width: fit-content;
+    padding: 13px 25px;
+    background: #ed1745;
+    color: white;
+    border: 1px solid #ed1745;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-submit:hover {
+    background: transparent;
+    color: #ff3155;
+}

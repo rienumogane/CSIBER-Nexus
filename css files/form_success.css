@@ -1,0 +1,57 @@
+/*  FORM SUCCESS MESSAGE */
+
+.success-popup {
+    background-color: #18181c;
+    color: white;
+    width: 500px;
+    padding: 50px 30px 35px;
+    margin: 50px auto;
+    text-align: center;
+    border: 1px solid #ff3158;
+    border-radius: 16px;
+}
+
+.success-popup h2 {
+    color: #ff3158;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.success-popup p {
+    color: #ddd;
+    font-size: 23px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.popup-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.close-btn {
+    background-color: #ff3158;
+    color: white;
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.close-btn:hover {
+    background-color: #d91e45;
+}
+
+.home-btn {
+    color: #ff3158;
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+.home-btn:hover {
+    color: white;
+}

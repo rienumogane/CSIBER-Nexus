@@ -1,0 +1,238 @@
+/* =====================================
+   EVENTS PAGE DESIGN
+===================================== */
+
+/* Page Title */
+.clubs-hero {
+    padding: 30px 0;
+}
+.title-box:hover {
+    border-color: #e63946;
+}
+
+.title-box h1 {
+    font-size: 38px;
+    color: white;
+    margin: 15px 0;
+}
+
+.title-box p {
+    color: #bbbbbb;
+}
+
+/* Past Events Heading */
+.head {
+    margin-bottom: 25px;
+}
+
+.head h2 {
+    font-size: 28px;
+    color: white;
+}
+
+.head p {
+    color: #bbbbbb;
+    line-height: 1.6;
+}
+
+/* Event Cards */
+.evcards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.ev {
+    flex: 1 1 300px;
+    max-width: 450px;
+    background-color: #19191c;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.ev:hover {
+    transform: translateY(-5px);
+    border-color: #e63946;
+}
+
+/* Event Images */
+.ev img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Event Information */
+.eb {
+    padding: 22px;
+}
+
+.chip {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #35131d;
+    color: #ff8095;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.ev h2 {
+    color: white;
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.ev p {
+    color: #bbbbbb;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Event Buttons */
+.event-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 12px;
+    background-color: #e63946;
+    color: white;
+    border: 1px solid #e63946;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.event-btn:hover {
+    background-color: transparent;
+    color: #e63946;
+}
+
+/* Registration Status */
+.status {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: #19191c;
+    border: 1px solid #333;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.status:hover {
+    border-color: #e63946;
+}
+
+.status p {
+    color: #bbbbbb;
+    line-height: 1.6;
+}
+
+/* General Buttons */
+.row {
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    margin: 8px 5px 8px 0;
+    background-color: #e63946;
+    color: white;
+    border: 1px solid #e63946;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #e63946;
+}
+
+.btn-line {
+    background-color: transparent;
+    color: white;
+    border-color: #555;
+}
+
+.btn-line:hover {
+    background-color: #e63946;
+    color: white;
+}
+
+/* Upcoming Events */
+.upcoming-box {
+    padding: 30px;
+    margin: 25px 0;
+    background-color: #19191c;
+    border: 1px solid #333;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.upcoming-box:hover {
+    border-color: #e63946;
+}
+
+.upcoming-box h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.upcoming-box p {
+    color: #bbbbbb;
+    line-height: 1.7;
+}
+
+/* Remove Underlines */
+.content a,
+.content a:hover {
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    padding: 22px;
+    background-color: #19191c;
+    border-top: 2px solid #e63946;
+    text-align: center;
+    color: #bbbbbb;
+}
+
+footer p {
+    margin: 7px 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    .content {
+        padding: 20px 15px;
+    }
+
+    .title-box h1 {
+        font-size: 29px;
+    }
+
+    .evcards {
+        flex-direction: column;
+    }
+
+    .ev {
+        max-width: 100%;
+    }
+
+    .upcoming-box {
+        padding: 22px 15px;
+    }
+}

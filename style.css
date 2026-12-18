@@ -1,0 +1,306 @@
+/* CSIBER Nexus - club website */
+/* black background with cherry red colour */
+
+body {
+    background-color: #111111;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+
+
+/* header: college logo on the left, names in the middle */
+header {
+    display: flex;
+    align-items: center;
+    background-color: #000000;
+    border-bottom: 4px solid #d2042d;
+    padding: 12px 20px;
+
+
+ 
+    
+}
+
+header img {
+    width: 90px;
+    height: 90px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.titles {
+    flex: 1;
+    text-align: center;
+}
+
+.titles h1 {
+    color: #d2042d;
+    font-size: 34px;
+    margin: 0;
+}
+
+.titles p {
+    margin: 3px 0 0 0;
+}
+
+
+
+
+
+/* menu */
+nav {
+    background-color: #d2042d;
+    padding: 10px;
+    text-align: center;
+}
+
+
+nav a {
+    color: #ffffff;
+    display: inline-block;
+    font-weight: bold;
+    margin: 3px 10px;
+    text-decoration: none;
+}
+nav a {
+    margin: 3px 10px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ff6680;
+    color: white;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+/* page content */
+main {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 10px 20px 20px 20px;
+}
+
+main > h2 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 28px;
+    margin: 25px 0 5px 0;
+}
+
+.intro {
+    color: #bbbbbb;
+    text-align: center;
+    margin-top: 0;
+}
+
+
+
+
+
+/* each block of the page */
+.section {
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    border-left: 5px solid #d2042d;
+    padding: 5px 20px 15px 20px;
+    margin: 20px 0;
+}
+
+.section h2 {
+    color: #d2042d;
+    margin-bottom: 8px;
+}
+
+.section h3 {
+    color: #ff6680;
+}
+
+a {
+    color: #ff4d6d;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+}
+
+.photo {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.caption {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+
+
+
+
+/* two clubs side by side */
+.two {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.club {
+    flex: 1;
+    min-width: 260px;
+    background-color: #111111;
+    border: 1px solid #333333;
+    padding: 15px;
+    text-align: center;
+}
+
+.club img {
+    width: 120px;
+    height: 120px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+
+
+
+
+
+/* club logo next to club information (about page) */
+.about-table td {
+    border: none;
+    vertical-align: middle;
+    width: 50%;
+}
+
+.logo-cell {
+    text-align: center;
+}
+
+.logo-cell img {
+    width: 170px;
+    height: 170px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+
+
+
+
+
+/* tables */
+   table {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid #454545;
+    border-radius: 8px;
+    background: #202020;
+}
+
+
+th {
+    background: linear-gradient(135deg, #d2042d, #a90025);
+    color: #fff;
+    padding: 11px 13px;
+    font-weight: 700;
+    border: 1px solid #d2042d;
+}
+
+td {
+    border: 1px solid #494949;
+    padding: 10px 13px;
+    vertical-align: middle;
+}
+
+ 
+ .image-align{
+    vertical-align: center;
+    border: 0;
+    text-align: center;
+    padding: 10px;
+ }
+
+/* registration form */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #222222;
+    border: 1px solid #666666;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 16px;
+    margin-top: 4px;
+    padding: 10px;
+}
+
+form button {
+    background-color: #d2042d;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 18px;
+    padding: 12px 25px;
+}
+
+form button:hover {
+    background-color: #ff2a55;
+}
+
+.note {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+
+
+
+
+
+/* Shared footer styling */
+/* bottom of the page */
+footer {
+    background-color: #000000;
+    border-top: 4px solid #d2042d;
+    font-size: 14px;
+    padding: 15px;
+    text-align: center;
+}
+
+footer a {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+
+

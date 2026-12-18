@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSIBER Nexus-Events</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css files/events.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html">
+            <img src="assets/logos/csiber-logo.jpg" alt="CSIBER Logo">
+        </a>
+
+        <div class="titles">
+            <h1>CSIBER <span>Nexus</span></h1>
+            <p>CODEX & TECHPRENEUR CLUB (UG-PG)</p>
+            <p>School of Computer Science and Applications, CSIBER, Kolhapur</p>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="events.html">Events</a>
+        <a href="register.html">Register</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <main class="content">
+
+        <!-- Page Heading -->
+        <section class="clubs-hero">
+            <div class="wrap">
+
+                <div class="title-box">
+                    <span class="tag">PAST | PRESENT | UPCOMING</span>
+
+                    <h1>EVENTS AT <span class="red">NEXUS</span></h1>
+
+                    <p class="lead">
+                        Explore our events, activities and achievements.
+                        Be a part of our next event.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Registration Status -->
+        <section>
+            <div class="wrap">
+
+                <div class="status">
+                    <span class="dot"></span>
+
+                    <div>
+                        <h3>Registration Currently Closed</h3>
+
+                        <p>
+                            No events are currently open for registration.
+                            Stay connected for upcoming events and announcements.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <a href="register.html" class="btn">
+                        How to Register
+                    </a>
+
+                    <a href="contact.html" class="btn btn-line">
+                        Contact Coordinators
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Past Events -->
+        <section>
+            <div class="wrap">
+
+                <div class="head">
+                    <h2>Our <span class="red">Past Events</span></h2>
+
+                    <p>Take a look at the activities organized by our club.</p>
+                </div>
+
+                <div class="evcards">
+
+                    <!-- First Event: Club Installation -->
+                    <div class="ev">
+
+                        <img src="assets/images/inauguration.jpg" alt="Club Installation Day">
+
+                        <div class="eb">
+
+                            <span class="chip">5 September 2026</span>
+
+                            <h2>Club Installation Day</h2>
+
+                            <p>
+                                The official beginning of CODEX and
+                                TECHPRENEUR Club with the installation
+                                of UG and PG student leaders.
+                            </p>
+
+                            <a href="installation.html" class="event-btn">
+                                View Event
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Second Event: ProtoVerse -->
+                    <div class="ev">
+
+                        <img src="assets/images/pv-flyer.jpg" alt="ProtoVerse Event">
+
+                        <div class="eb">
+
+                            <span class="chip">17 October 2026</span>
+
+                            <h2>ProtoVerse</h2>
+
+                            <p>
+                                A 3D prototyping competition where students
+                                presented innovative ideas, models and
+                                creative solutions.
+                            </p>
+
+                            <a href="protoverse.html" class="event-btn">
+                                View Event
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section>
+            <div class="wrap">
+
+                <div class="upcoming-box">
+
+                    <h2>What's <span class="red">Next?</span></h2>
+
+                    <p>
+                        Exciting activities and events are coming soon.
+                        Keep visiting our website for new announcements.
+                    </p>
+
+                    <a href="register.html" class="event-btn">
+                        Registration Details
+                    </a>
+
+                </div>
+
+                <!-- EVENT REGISTRATION FORM -->
+
+                <section class="event-registration">
+
+                    <p class="small-heading">JOIN THE EVENT</p>
+
+                    <h2>Event <span>Registration</span></h2>
+
+                    <p>Fill in your details to register for the event.</p>
+
+                    <form id="eventRegistrationForm" 
+                    action="form_success.html" method="get">
+
+                        <div class="form-group">
+                            <label for="studentName">Full Name</label>
+                            <input type="text" id="studentName" name="studentName" placeholder="Enter your full name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentEmail">Email Address</label>
+                            <input type="email" id="studentEmail" name="studentEmail" placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentPhone">Mobile Number</label>
+                            <input type="tel" id="studentPhone" name="studentPhone"
+                                placeholder="Enter your mobile number" pattern="[0-9]{10}" maxlength="10" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentCourse">Course and Year</label>
+                            <input type="text" id="studentCourse" name="studentCourse"
+                                placeholder="Example: BCA Second Year" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="teamSize">Team Size</label>
+                            <select id="teamSize" name="teamSize" required>
+                                <option value="">Select team size</option>
+                                <option value="Individual">Individual</option>
+                                <option value="2 Members">2 Members</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="teamMember">Team Member Name (if applicable)</label>
+                            <input type="text" id="teamMember" name="teamMember" placeholder="Enter teammate name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="eventTheme">Select Theme</label>
+                            <select id="eventTheme" name="eventTheme" required>
+                                <option value="">Select a theme</option>
+                                <option>Blockchain</option>
+                                <option>Robotics</option>
+                                <option>Biomechanics</option>
+                                <option>Innovative Tech Solutions</option>
+                                <option>Quantum Computing</option>
+                                <option>Networking</option>
+                                <option>AR / VR / MR</option>
+                                <option>Aeronautical Engineering</option>
+                                <option>Machine Learning</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="form-submit">
+                            Submit Registration
+                        </button>
+
+
+            </div>
+            </form>
+
+        </section>
+
+        </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>CSIBER Nexus - Learn | Build | Innovate | Lead</p>
+        <p>2026 School of Computer Science and Applications, CSIBER Kolhapur</p>
+    </footer>
+
+</body>
+
+</html>

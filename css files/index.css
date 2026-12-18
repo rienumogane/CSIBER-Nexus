@@ -1,0 +1,408 @@
+/* HOME PAGE */
+
+.home-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 5%;
+    box-sizing: border-box;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 25px 0 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.hero-content h1 span,
+.home-section h2 span,
+.home-footer span {
+    color: #ff3158;
+}
+
+.hero-content p {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: 0.4s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.03);
+}
+
+.section-label {
+    color: #ff3158;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+
+.home-btn {
+    display: inline-block;
+    background: #d2042d;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+    margin: 10px 5px 0 0;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: #ff3158;
+}
+
+.outline-btn {
+    background: transparent;
+    border: 1px solid #777;
+}
+
+/* STRIP */
+
+.highlight-strip {
+    background: #35101e;
+    color: white;
+    text-align: center;
+    padding: 13px;
+    border-top: 1px solid #d2042d;
+    border-bottom: 1px solid #d2042d;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+/* SECTIONS */
+
+.home-section {
+    margin: 35px 0;
+}
+
+.home-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* CLUB CARDS */
+
+.club-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.club-card {
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 13px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.club-card:hover {
+    transform: translateY(-5px);
+    border-color: #d2042d;
+}
+
+.club-card h3 {
+    color: #ff3158;
+}
+
+.club-card p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.club-card a {
+    color: #ff3158;
+    text-decoration: none;
+}
+
+/* INSTALLATION PHOTOS */
+
+.installation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.photo-card {
+    background: #171717;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.photo-card:hover img {
+    transform: scale(1.05);
+}
+
+.photo-card p {
+    padding: 0 12px;
+    color: white;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat-card {
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #ff3158;
+    font-size: 25px;
+    margin: 0;
+}
+
+/* EVENT */
+
+.event-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #171717;
+    padding: 20px;
+    border-radius: 13px;
+}
+
+.event-card img {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.event-card img:hover {
+    transform: scale(1.03);
+}
+
+.event-card p {
+    color: #aaaaaa;
+}
+
+/* VALUES */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.value-card {
+    background: #171717;
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    border-color: #d2042d;
+    transform: translateY(-4px);
+}
+
+.value-card h3 {
+    color: #ff3158;
+}
+
+/* FOOTER */
+
+.home-footer {
+    background: #101010;
+    border-top: 2px solid #d2042d;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.home-footer p {
+    color: #999;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .home-main {
+        padding: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .club-grid,
+    .installation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .event-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .event-card img {
+        width: 100%;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+
+
+/* RUNNING MARQUEE */
+
+.highlight-strip {
+    background: #35101e;
+    color: white;
+    overflow: hidden;
+    padding: 13px 0;
+    border-top: 1px solid #d2042d;
+    border-bottom: 1px solid #d2042d;
+}
+
+.marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee-run 18s linear infinite;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding-right: 35px;
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.marquee-content span:nth-child(even) {
+    color: #ff3158;
+}
+
+@keyframes marquee-run {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.marquee:hover {
+    animation-play-state: paused;
+}
+
+/* CLUB LOGOS */
+
+.club-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.club-heading img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: #fff;
+    padding: 4px;
+    transition: 0.4s;
+}
+
+.club-heading h3 {
+    margin: 0;
+    color: #ff3158;
+    font-size: 22px;
+}
+
+
+/* MINDSET HOVER EFFECT */
+
+.value-card {
+    background: #171717;
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.value-card h3 {
+    color: #ff3158;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.value-card:hover {
+    border-color: #ff3158;
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(255, 49, 88, 0.15);
+}
+
+.value-card:hover h3 {
+    letter-spacing: 2px;
+    transform: translateX(5px);
+    color: #ffffff;
+}

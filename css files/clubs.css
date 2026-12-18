@@ -1,0 +1,250 @@
+/* CLUBS PAGE */
+
+.clubs-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 5%;
+    box-sizing: border-box;
+}
+
+/* HERO SECTION */
+
+.clubs-hero {
+    text-align: center;
+    padding: 10px 5px;
+    background: linear-gradient(135deg, #1b1016, #171717);
+    border-radius: 15px;
+    margin-bottom: 40px;
+    border: 1px solid #333;
+}
+
+.clubs-hero h1 {
+    font-size: 42px;
+    color: white;
+    margin: 15px 0;
+}
+
+.clubs-hero h1 span {
+    color: #ff3158;
+}
+
+.clubs-hero p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.section-label {
+    color: #ff3158;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* CLUB DETAILS */
+
+.club-detail {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 35px;
+    align-items: center;
+    background: #18181b;
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 35px;
+    margin: 30px 0;
+    transition: 0.4s ease;
+}
+
+.club-detail:hover {
+    border-color: #ff3158;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255,49,88,0.12);
+}
+
+
+/* CLUB INTRO */
+
+.club-intro {
+    text-align: center;
+    padding: 20px;
+}
+
+.club-logo {
+    width: 110px;
+    height: 110px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff3158, #8b001f);
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    border: 5px solid #292929;
+    outline: 2px solid #ff3158;
+    transition: 0.4s;
+}
+
+.club-detail:hover .club-logo {
+    transform: rotate(8deg) scale(1.08);
+}
+
+.club-intro h2 {
+    color: white;
+    font-size: 30px;
+    margin: 22px 0 8px;
+}
+
+.club-motto {
+    color: #ff8098;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* CLUB INFORMATION */
+
+.club-description {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.club-list {
+    padding-left: 20px;
+    margin: 20px 0;
+}
+
+.club-list li {
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.club-list li::marker {
+    color: #ff3158;
+}
+
+
+/* CLUB LEADERS */
+
+.club-leaders {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.club-leaders div {
+    background: #222226;
+    padding: 14px;
+    border-left: 3px solid #d2042d;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.club-leaders div:hover {
+    background: #35121d;
+    transform: translateX(5px);
+}
+
+.club-leaders small {
+    display: block;
+    color: #ff8098;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.club-leaders strong {
+    display: block;
+    color: white;
+    font-size: 14px;
+}
+
+
+/* BUTTON */
+
+.club-btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 11px 22px;
+    background: #d2042d;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.club-btn:hover {
+    background: #ff3158;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255,49,88,0.25);
+}
+
+/* FOOTER */
+
+.clubs-footer {
+    background: #101010;
+    border-top: 2px solid #d2042d;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.clubs-footer h3 {
+    color: white;
+}
+
+.clubs-footer h3 span {
+    color: #ff3158;
+}
+
+.clubs-footer p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .clubs-main {
+        padding: 20px;
+    }
+
+    .clubs-hero {
+        padding: 35px 15px;
+    }
+
+    .clubs-hero h1 {
+        font-size: 30px;
+    }
+
+    .club-detail {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 15px;
+    }
+
+    .club-intro {
+        padding: 10px;
+    }
+
+    .club-leaders {
+        grid-template-columns: 1fr;
+    }
+
+    .club-cta h2 {
+        font-size: 25px;
+    }
+
+    .top-btn {
+        bottom: 18px;
+        right: 18px;
+    }
+}
