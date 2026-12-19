@@ -213,26 +213,3 @@ footer p {
     line-height: 1.6;
 }
 
-/* Responsive */
-@media screen and (max-width: 768px) {
-
-    .content {
-        padding: 20px 15px;
-    }
-
-    .title-box h1 {
-        font-size: 29px;
-    }
-
-    .evcards {
-        flex-direction: column;
-    }
-
-    .ev {
-        max-width: 100%;
-    }
-
-    .upcoming-box {
-        padding: 22px 15px;
-    }
-}
