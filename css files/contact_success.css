@@ -1,0 +1,153 @@
+
+
+/* ==========================
+   CONTACT SUCCESS PAGE
+========================== */
+
+/* Main Section */
+.success-container {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+/* Main Success Div */
+.success-card {
+    width: 90%;
+    max-width: 650px;
+    padding: 40px;
+    text-align: center;
+    background: #202024;
+    border: 1px solid #38383d;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.success-card:hover {
+    border-color: #ff3158;
+    box-shadow: 0 8px 25px rgba(255, 49, 88, 0.15);
+    transform: translateY(-5px);
+}
+
+
+/* Success Label */
+.success-label {
+    color: #ff3158;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Main Heading */
+.success-card h1 {
+    color: white;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.success-card h1 span {
+    color: #ff3158;
+}
+
+/* Success Message */
+.success-message {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+/* What's Next Div */
+.success-info {
+    padding: 22px;
+    margin: 25px 0;
+    text-align: left;
+    background: #141416;
+    border: 1px solid #38383d;
+    border-left: 4px solid #ff3158;
+    border-radius: 7px;
+    transition: 0.3s ease;
+}
+
+.success-info:hover {
+    background: #29292d;
+    border-color: #ff3158;
+    transform: translateY(-3px);
+}
+
+.success-info h3 {
+    color: #ff3158;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.success-info p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* Bottom Message */
+.success-note {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+/* Home Page Button */
+.home-btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: #d2042d;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #d2042d;
+    transition: 0.3s ease;
+}
+
+.home-btn:hover {
+    background: #ff3158;
+    border-color: #ff3158;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(255, 49, 88, 0.25);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .success-container {
+        padding: 35px 15px;
+    }
+
+    .success-card {
+        width: 100%;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    .success-card h1 {
+        font-size: 27px;
+    }
+
+    .success-message {
+        font-size: 14px;
+    }
+
+    .success-info {
+        padding: 18px;
+    }
+
+    .home-btn {
+        width: 100%;
+        padding: 13px 0;
+        box-sizing: border-box;
+    }
+
+}

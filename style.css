@@ -303,4 +303,163 @@ footer a {
 
 
 
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* TABLET VIEW */
+@media screen and (max-width: 992px) {
+
+    /* Header */
+    header {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    header img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .titles h1 {
+        font-size: 28px;
+    }
+
+    /* Navigation */
+    nav {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 10px 14px;
+    }
+
+    /* Main content */
+    .container,
+    .content {
+        width: 90%;
+        margin: auto;
+    }
+
+    /* Images */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Sections */
+    .hero {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* MOBILE VIEW */
+@media screen and (max-width: 600px) {
+
+    /* Header */
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 10px;
+    }
+
+    header img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .titles h1 {
+        font-size: 24px;
+    }
+
+    .titles p {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        gap: 5px;
+        padding: 10px;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    /* Headings */
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    /* Main content */
+    .container,
+    .content {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Hero section */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    /* Images */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Forms */
+    input,
+    textarea,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Buttons */
+    button {
+        max-width: 100%;
+    }
+
+    /* Success message */
+    .success-popup {
+        width: 85%;
+        padding: 25px 15px;
+        box-sizing: border-box;
+    }
+
+    .success-popup h2 {
+        font-size: 25px;
+    }
+
+    .success-popup p {
+        font-size: 17px;
+    }
+
+    .popup-buttons {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
 
